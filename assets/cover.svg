@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#04121f"/><stop offset="1" stop-color="#0b3b5e"/></linearGradient></defs>
+<rect width="1200" height="400" fill="url(#g)"/>
+<circle cx="1050" cy="60" r="180" fill="#22d3ee" opacity="0.14"/><circle cx="1120" cy="330" r="130" fill="#22d3ee" opacity="0.10"/>
+<g stroke="#22d3ee" stroke-width="2" opacity="0.55"><path d="M830 300 L910 215 L980 255 L1065 145 L1145 190" fill="none"/><circle cx="910" cy="215" r="6" fill="#22d3ee"/><circle cx="1065" cy="145" r="6" fill="#22d3ee"/></g>
+<text x="70" y="140" font-family="Segoe UI, Arial, sans-serif" font-size="54" font-weight="700" fill="#ffffff">Korrapati Praneeth Chowdary</text>
+<text x="72" y="198" font-family="Segoe UI, Arial, sans-serif" font-size="29" fill="#e5e7eb">Python Developer | AI/ML Engineer</text>
+<rect x="70" y="228" width="90" height="5" rx="2" fill="#22d3ee"/>
+<text x="72" y="282" font-family="Segoe UI, Arial, sans-serif" font-size="24" fill="#22d3ee">LLM Agents · FastAPI · React · PyTorch</text>
+<text x="72" y="332" font-family="Segoe UI, Arial, sans-serif" font-size="21" fill="#cbd5e1">Open to roles in Hyderabad, Bengaluru &amp; Chennai</text>
+</svg>
